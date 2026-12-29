@@ -5,7 +5,7 @@ applyTo: "**/*.py"
 
 # Python Guidelines
 
-Instructions for writing clean, consistent Python in this repository. Target Python 3.10+
+Instructions for writing clean, consistent Python in this repository. Target Python 3.14+
 with Ruff for linting and formatting.
 
 ## Project Context
