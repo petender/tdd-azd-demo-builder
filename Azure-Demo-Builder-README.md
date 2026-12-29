@@ -48,6 +48,8 @@ The workflow is a multi-step pipeline. Each step is handled by a dedicated agent
 
 All artifacts land in `generated-scenarios/{project}/`, giving you a self-contained, version-controlled demo package.
 
+Service, SKU, and model availability and quota vary by subscription and region. Review the generated assessment and Azure costs before deployment; generated artifacts are not a substitute for deployment and security testing.
+
 ## Prerequisites
 
 | Requirement                                                                                                     | Purpose                                   |
@@ -57,7 +59,7 @@ All artifacts land in `generated-scenarios/{project}/`, giving you a self-contai
 | [Azure Developer CLI (`azd`)](https://learn.microsoft.com/azure/developer/azure-developer-cli/install-azd)      | Deploys infrastructure                    |
 | [Azure CLI (`az`)](https://learn.microsoft.com/cli/azure/install-azure-cli)                                     | Governance discovery and authentication   |
 | [Bicep CLI](https://learn.microsoft.com/azure/azure-resource-manager/bicep/install)                             | Template compilation and linting          |
-| [Python 3.10+](https://www.python.org/)                                                                         | Diagram generation                        |
+| [Python 3.11+](https://www.python.org/)                                                                         | Diagram generation                        |
 | [Graphviz](https://graphviz.org/download/)                                                                      | Required by the `diagrams` Python library |
 | [GitHub CLI (`gh`)](https://cli.github.com/)                                                                     | Fork, branch, PR, and issue operations (required for contributing) |
 | An Azure subscription                                                                                           | Target for deployments                    |

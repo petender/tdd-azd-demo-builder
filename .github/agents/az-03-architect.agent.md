@@ -119,7 +119,7 @@ Verify these are documented — **auto-default if missing**:
 1. **Read requirements** — Parse `01-requirements.md` for scope, services, and scale
 2. **Search docs** — Query Microsoft docs for each Azure service and architecture pattern
 3. **Assess trade-offs** — Evaluate service options, identify primary concerns
-4. **Select SKUs** — Choose resource SKUs and tiers appropriate for demo/PoC
+4. **Select SKUs** — Choose resource SKUs and tiers appropriate for demo/PoC. Check current Microsoft documentation for service/SKU and, where applicable, model/version/deployment-type availability in the chosen region. Check subscription access and quota when available; regional availability alone does not guarantee capacity. Record source links, verification date, data-processing geography, and any unverified requirements in the assessment. Do not claim availability is verified if the necessary tools or access are missing.
 5. **Generate assessment** — Save `02-architecture-assessment.md` using template structure
 6. **Self-validate** — Run `npm run lint:artifact-templates` and fix any errors
 7. **Automatic handoff** — Present summary and continue to the next workflow step
@@ -163,6 +163,7 @@ Include attribution header from the template file (do not hardcode).
 - [ ] SKUs appropriate for demo/PoC scope (not over-provisioned)
 - [ ] H2 headings match azure-artifacts templates exactly
 - [ ] Region selection justified (default: swedencentral)
+- [ ] Current service/SKU and model/version/deployment-type availability researched for the selected region; subscription quota and access checked where possible, or explicitly marked unverified
 - [ ] AVM modules recommended where available
 - [ ] Trade-offs explicitly documented
 - [ ] Handoff summary presented before automatic delegation
