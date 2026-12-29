@@ -171,7 +171,7 @@ Keep findings **in working context only** — do NOT save governance constraints
 For EACH resource in the architecture:
 
 1. Query `mcp_bicep_list_avm_metadata` for AVM availability
-2. If AVM exists → use it, trust default SKUs
+2. If AVM exists → use it after checking the chosen SKU and module defaults against current regional availability and the architecture requirements
 3. If no AVM → plan raw Bicep resource, run deprecation checks
 4. Document module path + version for the implementation plan
 
